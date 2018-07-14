@@ -1,11 +1,11 @@
-1.建立本地创库并初始化。git init
-2.把文件添加到本地暂缓区，并提交本地库。git add “文件名” 、git commit （或者git commit -m “加注释内容”直接提交）
-3.关联远程仓库。git remote add origin <远端地址（http或ssh）>
-4.推送到远端。git push origin master（分支名）
-5.从远程仓库拉新代码。git clone <远程地址> <项目名>
-6.更新本地项目。git pull origin <分支master>
+1.建立本地创库并初始化。git init。
+2.把文件添加到本地暂缓区，并提交本地库。git add “文件名” 、git commit （或者git commit -m “加注释内容”直接提交）。
+3.关联远程仓库。git remote add origin <远端地址（http或ssh）>。
+4.推送到远端。git push origin master（分支名）。
+5.从远程仓库拉新代码。git clone <远程地址> <项目名>。
+6.更新本地项目。git pull origin <分支master>。
 7.配ssh key：ssh-keygen -t -C 自己注册邮箱，（然后一直按回车；如果成功 cd .ssh 到目录下复制id_rsa.pub 粘贴到github的setting->SSH 
-key。然后再建立远端代号（如上面第三步）git remote add origin(即远端代号) <远端地址ssh>.
-8.新建分支：git batch <新分支>
-9.切换分支：gti checkout <目标分支>
+key。然后再建立远端代号（如上面第三步）git remote add origin(即远端代号) <远端地址ssh>。
+8.新建分支：git batch <新分支>。
+9.切换分支：gti checkout <目标分支>。
 10.合并分支：先切换到主分支 git checkout <主分支>   git merge <小分支>  小分支--->主分支(小分子合并到主分支)。
